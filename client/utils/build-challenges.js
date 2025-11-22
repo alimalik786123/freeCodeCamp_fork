@@ -18,7 +18,7 @@ const {
 } = require('../../curriculum/dist/file-handler.js');
 const {
   transformSuperBlock
-} = require('../../curriculum/dist/build-superblock.js');
+} = require('../../curriculum/dist/buildsuperblock.js');
 const { getSuperOrder } = require('../../curriculum/dist/super-order.js');
 
 const curriculumLocale = process.env.CURRICULUM_LOCALE || 'english';
